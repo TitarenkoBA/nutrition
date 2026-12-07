@@ -17,7 +17,7 @@ import "./questionnaire.css";
 interface Props {
   telegram: string;
   email: string;
-  /** Имя нутрициолога — оператор персональных данных в тексте согласия. */
+  /** Имя специалиста по питанию — оператор персональных данных в тексте согласия. */
   ownerName: string;
   /** Полный адрес политики конфиденциальности (попадает в PDF). */
   privacyUrl: string;

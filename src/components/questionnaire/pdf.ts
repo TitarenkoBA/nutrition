@@ -102,7 +102,7 @@ export async function buildPdf(values: Values, operator: Operator): Promise<Blob
   doc.setFont("PTSans", "normal");
 
   const fullName = str(values, "fullName").trim() || "Без имени";
-  doc.setProperties({ title: `Анкета — ${fullName}`, subject: "Анкета клиента нутрициолога" });
+  doc.setProperties({ title: `Анкета — ${fullName}`, subject: "Анкета клиента специалиста по питанию" });
 
   const pageW = doc.internal.pageSize.getWidth();
   const pageH = doc.internal.pageSize.getHeight();

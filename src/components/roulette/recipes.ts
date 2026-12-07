@@ -505,7 +505,7 @@ export function recipesFor(combo: Combo, opts: RecipeOptions = {}): Recipe[] {
   }));
 }
 
-/** Короткая подсказка нутрициолога, почему сочетание удачное. */
+/** Короткая подсказка специалиста по питанию, почему сочетание удачное. */
 export function pairingTip(c: Combo): string | null {
   if (c.protein.iron && c.veg.vitaminC) {
     return `Витамин C из ${c.veg.id === "broccoli" ? "брокколи" : c.veg.gen} помогает лучше усваивать железо из ${c.protein.gen}.`;
